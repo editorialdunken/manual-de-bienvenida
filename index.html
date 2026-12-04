@@ -9,7 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --azul:#004aad;--azul-osc:#003c8f;--azul-claro:#3f75ab;
+    --azul:#003E96;--azul-osc:#003c8f;--azul-claro:#3f75ab;
     --naranja:#f88f38;--naranja-osc:#d8730f;--naranja-suave:#fdeddc;
     --azul-suave:#e9f0fa;--crema:#fbf7f0;--blanco:#fefefd;
     --tinta:#1c2433;--gris:#5d6675;--linea:#e6e9ef;
@@ -23,7 +23,7 @@
   a{color:var(--azul);}
 
   /* HERO */
-  .hero{position:relative;background:linear-gradient(155deg,#003c8f 0%,#004aad 52%,#0a59c4 100%);color:#fff;padding:64px 24px 150px;overflow:hidden;text-align:center;}
+  .hero{position:relative;background:linear-gradient(155deg,#003c8f 0%,#003E96 52%,#0a59c4 100%);color:#fff;padding:64px 24px 150px;overflow:hidden;text-align:center;}
   .blob{position:absolute;border-radius:50%;pointer-events:none;}
   .blob.b1{width:380px;height:380px;background:radial-gradient(circle,rgba(248,143,56,.34),transparent 70%);top:-150px;right:-110px;}
   .blob.b2{width:300px;height:300px;background:radial-gradient(circle,rgba(255,255,255,.13),transparent 70%);bottom:-120px;left:-80px;}
@@ -64,7 +64,7 @@
   .pill .ptxt b{display:block;color:var(--tinta);font-size:1rem;margin-bottom:1px;font-family:'Fraunces',serif;}
 
   /* ÍNDICE */
-  .toc-card{background:linear-gradient(160deg,#004aad,#0a59c4);border-radius:22px;padding:34px 38px;margin-bottom:26px;box-shadow:var(--sombra);color:#fff;}
+  .toc-card{background:linear-gradient(160deg,#003E96,#0a59c4);border-radius:22px;padding:34px 38px;margin-bottom:26px;box-shadow:var(--sombra);color:#fff;}
   .toc-card h4{font-family:'Fraunces',serif;font-size:1.15rem;margin-bottom:16px;color:#fff;}
   .toc-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
   .toc-grid a{display:flex;align-items:center;gap:11px;text-decoration:none;color:#fff;padding:11px 13px;border-radius:11px;background:rgba(255,255,255,.08);transition:background .16s,transform .16s;font-size:.93rem;font-weight:500;}
@@ -75,7 +75,7 @@
   .timeline{margin-top:24px;position:relative;}
   .step{position:relative;padding:0 0 8px 0;margin-bottom:14px;display:grid;grid-template-columns:64px 1fr;gap:18px;}
   .step-rail{display:flex;flex-direction:column;align-items:center;}
-  .step-num{width:54px;height:54px;border-radius:16px;flex-shrink:0;background:linear-gradient(145deg,#004aad,#0a59c4);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-weight:700;font-size:1.35rem;box-shadow:var(--sombra-sm);}
+  .step-num{width:54px;height:54px;border-radius:16px;flex-shrink:0;background:linear-gradient(145deg,#003E96,#0a59c4);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-weight:700;font-size:1.35rem;box-shadow:var(--sombra-sm);}
   .step-line{flex:1;width:2.5px;background:var(--linea);margin-top:6px;border-radius:3px;min-height:18px;}
   .step:last-child .step-line{display:none;}
   .step-body{background:var(--crema);border:1px solid var(--linea);border-radius:16px;padding:20px 22px;}
@@ -207,6 +207,7 @@
     .sec-head{gap:12px;}
     .sec-ico{width:46px;height:46px;}
   }
+  @media(max-width:560px){.social-grid{grid-template-columns:1fr}} .social .stxt{min-width:0} /* 4/12: en celular no se corre de costado */
 </style>
 </head>
 <body>
@@ -224,7 +225,7 @@
     </span>
     <h1>Tu libro empieza a <em>tomar forma</em></h1>
     <p class="lead">Acabás de dar un paso importante. Esta guía te acompaña desde la orden de publicación hasta que tu obra llega a manos de los lectores.</p>
-    <div class="hero-mark">Editorial Dunken · 30 años junto al autor independiente</div>
+    <div class="hero-mark">Editorial Dunken · +30 años junto al autor independiente</div>
   </div>
   <div class="scroll-cue">
     <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M7 10l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -235,21 +236,21 @@
 
   <section class="card">
     <div class="sec-head">
-      <div class="sec-ico"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="15.5" width="16" height="4.5" rx="1" stroke="#004aad" stroke-width="1.7"/><rect x="5.5" y="11" width="13" height="4.5" rx="1" stroke="#004aad" stroke-width="1.7"/><path d="M9 11V5.5a1 1 0 011-1h7a1 1 0 011 1V11" stroke="#004aad" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 4.5v6.5" stroke="#f88f38" stroke-width="1.7"/></svg></div>
+      <div class="sec-ico"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="15.5" width="16" height="4.5" rx="1" stroke="#003E96" stroke-width="1.7"/><rect x="5.5" y="11" width="13" height="4.5" rx="1" stroke="#003E96" stroke-width="1.7"/><path d="M9 11V5.5a1 1 0 011-1h7a1 1 0 011 1V11" stroke="#003E96" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 4.5v6.5" stroke="#f88f38" stroke-width="1.7"/></svg></div>
       <div><div class="eyebrow">Bienvenida</div><h2>Gracias por confiar en nosotros</h2></div>
     </div>
     <p class="sec-sub">Hace más de 30 años acompañamos a autores independientes a transformar su manuscrito en un libro real. Nos entusiasma sumar tu historia a ese camino. Antes de empezar, tres cosas que queremos que tengas claras:</p>
     <div class="intro-grid">
       <div class="pill">
-        <div class="pico"><svg viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4" stroke="#004aad" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9" stroke="#004aad" stroke-width="1.7"/></svg></div>
+        <div class="pico"><svg viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4" stroke="#003E96" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9" stroke="#003E96" stroke-width="1.7"/></svg></div>
         <div class="ptxt"><b>Tu obra es 100% tuya</b>Conservás todos los derechos de autor. No hay compromiso de exclusividad: podés publicar con quien quieras, cuando quieras.</div>
       </div>
       <div class="pill">
-        <div class="pico"><svg viewBox="0 0 24 24" fill="none"><path d="M3 7l9-4 9 4-9 4-9-4z" stroke="#004aad" stroke-width="1.7" stroke-linejoin="round"/><path d="M3 7v6l9 4 9-4V7" stroke="#004aad" stroke-width="1.7" stroke-linejoin="round"/></svg></div>
+        <div class="pico"><svg viewBox="0 0 24 24" fill="none"><path d="M3 7l9-4 9 4-9 4-9-4z" stroke="#003E96" stroke-width="1.7" stroke-linejoin="round"/><path d="M3 7v6l9 4 9-4V7" stroke="#003E96" stroke-width="1.7" stroke-linejoin="round"/></svg></div>
         <div class="ptxt"><b>Te acompañamos en todo</b>Ponemos a tu disposición toda nuestra estructura: diseño, impresión, distribución y difusión.</div>
       </div>
       <div class="pill">
-        <div class="pico"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8" stroke="#004aad" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+        <div class="pico"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8" stroke="#003E96" stroke-width="1.7" stroke-linecap="round"/></svg></div>
         <div class="ptxt"><b>Publicar es una experiencia</b>Más que un producto, es un camino. Esta guía es para que lo transites con tranquilidad. Te recomendamos guardarla.</div>
       </div>
     </div>
@@ -260,7 +261,7 @@
     <div class="toc-grid">
       <a href="#recorrido"><span class="tn">1</span> El recorrido de tu libro</a>
       <a href="#requisitos"><span class="tn">2</span> Qué necesitamos para empezar</a>
-      <a href="#plazos"><span class="tn">3</span> Plazos reales del proceso</a>
+      <a href="#plazos"><span class="tn">3</span> Los tiempos del proceso</a>
       <a href="#panel"><span class="tn">4</span> Tu Panel de Autor</a>
       <a href="#contacto"><span class="tn">5</span> Cómo nos contactás</a>
       <a href="#faq"><span class="tn">6</span> Preguntas frecuentes</a>
@@ -270,7 +271,7 @@
 
   <section class="card" id="recorrido">
     <div class="sec-head">
-      <div class="sec-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M4 18L9 6l5 8 3-4 3 8" stroke="#004aad" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="6" r="1.7" fill="#f88f38"/><circle cx="20" cy="18" r="1.7" fill="#f88f38"/></svg></div>
+      <div class="sec-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M4 18L9 6l5 8 3-4 3 8" stroke="#003E96" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="6" r="1.7" fill="#f88f38"/><circle cx="20" cy="18" r="1.7" fill="#f88f38"/></svg></div>
       <div><div class="eyebrow">Etapa por etapa</div><h2>El recorrido de tu libro</h2></div>
     </div>
     <p class="sec-sub">Tu obra atraviesa siete grandes momentos. Conocer el mapa completo te ayuda a saber siempre en qué punto estás. Cuando hay algo de tu parte, lo vas a ver marcado en naranja.</p>
@@ -302,7 +303,7 @@
         <div class="step-rail"><div class="step-num">4</div><div class="step-line"></div></div>
         <div class="step-body">
           <div class="head"><h3>Correcciones y autorización</h3><span class="who"><svg viewBox="0 0 24 24" fill="none"><path d="M3 11l18-7-7 18-3-7-8-4z" stroke="#d8730f" stroke-width="1.8" stroke-linejoin="round"/></svg>Autor + Diseño</span></div>
-          <p>Revisás la galera con calma y enviás tus correcciones, todas juntas en un solo envío. Se hacen las rondas necesarias hasta que todo esté perfecto.</p>
+          <p>Revisás la galera con calma y enviás tus correcciones, todas juntas en un solo envío. Se hacen las rondas que hagan falta hasta que quede como querés.</p>
           <div class="todo"><svg viewBox="0 0 24 24" fill="none"><path d="M12 8v8M8 12h8" stroke="#d8730f" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="9" stroke="#f88f38" stroke-width="1.7"/></svg><span><b>De tu parte:</b> revisar y autorizar interior y tapa. Una vez autorizado, no se pueden hacer más cambios.</span></div>
         </div>
       </div>
@@ -332,20 +333,20 @@
 
   <section class="card" id="requisitos">
     <div class="sec-head">
-      <div class="sec-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L20 7" stroke="#004aad" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="sec-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L20 7" stroke="#003E96" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
       <div><div class="eyebrow">Para arrancar</div><h2>Qué necesitamos para empezar</h2></div>
     </div>
     <p class="sec-sub">Para que el equipo de diseño pueda comenzar, necesitamos dos cosas. Mientras tanto, tu orden queda abierta y a la espera.</p>
     <div class="reqs">
       <div class="req">
         <span class="rtag">Requisito 1</span>
-        <div class="rico"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="18" height="13" rx="2.5" stroke="#004aad" stroke-width="1.8"/><path d="M3 10h18" stroke="#004aad" stroke-width="1.8"/><path d="M7 15h4" stroke="#f88f38" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+        <div class="rico"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="18" height="13" rx="2.5" stroke="#003E96" stroke-width="1.8"/><path d="M3 10h18" stroke="#003E96" stroke-width="1.8"/><path d="M7 15h4" stroke="#f88f38" stroke-width="2.2" stroke-linecap="round"/></svg></div>
         <h3>Primer pago acreditado</h3>
         <p>El diseño se activa cuando el primer pago figura acreditado. Si ya lo hiciste, podés verificarlo en tu Panel de Autor.</p>
       </div>
       <div class="req">
         <span class="rtag">Requisito 2</span>
-        <div class="rico"><svg viewBox="0 0 24 24" fill="none"><path d="M5 4h10l4 4v12H5z" stroke="#004aad" stroke-width="1.8" stroke-linejoin="round"/><path d="M15 4v4h4" stroke="#004aad" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 13h6M9 16h6" stroke="#f88f38" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <div class="rico"><svg viewBox="0 0 24 24" fill="none"><path d="M5 4h10l4 4v12H5z" stroke="#003E96" stroke-width="1.8" stroke-linejoin="round"/><path d="M15 4v4h4" stroke="#003E96" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 13h6M9 16h6" stroke="#f88f38" stroke-width="2" stroke-linecap="round"/></svg></div>
         <h3>Material completo</h3>
         <p>El interior en su versión final y todo el material de tapa, enviados por correo. Cuanto más pulido, más ágil el proceso.</p>
       </div>
@@ -358,77 +359,77 @@
 
   <section class="card" id="plazos">
     <div class="sec-head">
-      <div class="sec-ico"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="13" r="8" stroke="#004aad" stroke-width="1.8"/><path d="M12 9v4l3 2" stroke="#004aad" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 2h6" stroke="#f88f38" stroke-width="2.2" stroke-linecap="round"/></svg></div>
-      <div><div class="eyebrow">Tiempos</div><h2>Plazos reales del proceso</h2></div>
+      <div class="sec-ico"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="13" r="8" stroke="#003E96" stroke-width="1.8"/><path d="M12 9v4l3 2" stroke="#003E96" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 2h6" stroke="#f88f38" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+      <div><div class="eyebrow">Tiempos</div><h2>Los tiempos del proceso</h2></div>
     </div>
-    <p class="sec-sub">Preferimos ser honestos con los tiempos. Trabajamos muchos proyectos a la vez y le damos a cada libro la dedicación que merece. Estos son los plazos de referencia:</p>
+    <p class="sec-sub">Preferimos ser claros con los tiempos. Lo que más define cuándo tenés tu libro es la etapa de correcciones, y ese ritmo lo marcás vos.</p>
     <div class="plazos">
       <div class="plazo">
         <div class="pico"><svg viewBox="0 0 24 24" fill="none"><path d="M6 9V3h12v6M6 18h12v3H6zM4 9h16v7H4z" stroke="#d8730f" stroke-width="1.7" stroke-linejoin="round"/></svg></div>
-        <div class="big">30–45<small> días</small></div>
-        <div class="lbl">Impresión y encuadernación, una vez dada la autorización final</div>
+        <div class="big">Vos</div>
+        <div class="lbl">Marcás el ritmo de las correcciones de galera</div>
       </div>
       <div class="plazo">
         <div class="pico"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="13" r="8" stroke="#d8730f" stroke-width="1.7"/><path d="M12 9v4l3 2" stroke="#d8730f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 2h6" stroke="#d8730f" stroke-width="2" stroke-linecap="round"/></svg></div>
-        <div class="big">60–90<small> días</small></div>
-        <div class="lbl">Desde la autorización final hasta tener tu libro listo</div>
+        <div class="big">Pocas<small> semanas</small></div>
+        <div class="lbl">Una vez que aprobás las correcciones, tu libro se imprime</div>
       </div>
       <div class="plazo">
         <div class="pico"><svg viewBox="0 0 24 24" fill="none"><path d="M3 9l1.5 10h15L21 9zM3 9l3-5h12l3 5" stroke="#d8730f" stroke-width="1.7" stroke-linejoin="round"/></svg></div>
         <div class="big">2–3<small> meses</small></div>
-        <div class="lbl">Ingreso y recepción del libro en librerías y cadenas</div>
+        <div class="lbl">Distribución a librerías, según tu tirada</div>
       </div>
     </div>
     <div class="callout info">
-      <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#004aad" stroke-width="1.7"/><path d="M12 11v5" stroke="#004aad" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="8" r="1.2" fill="#004aad"/></svg>
-      <div class="cbody"><b>Dónde está el tiempo de tu libro</b>En general, desde la autorización final hasta tener el libro listo pasan entre 60 y 90 días. La impresión y encuadernación en sí llevan unos 30 a 45 días. ¿De dónde sale el resto del tiempo? Sobre todo de la etapa de correcciones: tu libro no puede entrar a imprenta hasta que autorices la versión final, así que cuanto más ágil sea el ida y vuelta de las galeras, antes avanza todo. Las fechas son estimativas y también pueden variar por demanda del taller, insumos o feriados.</div>
+      <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#003E96" stroke-width="1.7"/><path d="M12 11v5" stroke="#003E96" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="8" r="1.2" fill="#003E96"/></svg>
+      <div class="cbody"><b>Dónde está el tiempo de tu libro</b>Tu libro no puede entrar a imprenta hasta que autorices la versión final. Por eso, cuanto más ágil sea el ida y vuelta de las galeras, antes avanza todo. Una vez que aprobás las correcciones, se imprime en pocas semanas. La distribución a librerías lleva entre 2 y 3 meses.</div>
     </div>
   </section>
 
   <section class="card" id="panel">
     <div class="sec-head">
-      <div class="sec-ico"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2.5" stroke="#004aad" stroke-width="1.8"/><path d="M3 9h18" stroke="#004aad" stroke-width="1.8"/><circle cx="6" cy="6.5" r="1" fill="#f88f38"/><path d="M7 13h5M7 16h8" stroke="#f88f38" stroke-width="1.9" stroke-linecap="round"/></svg></div>
+      <div class="sec-ico"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2.5" stroke="#003E96" stroke-width="1.8"/><path d="M3 9h18" stroke="#003E96" stroke-width="1.8"/><circle cx="6" cy="6.5" r="1" fill="#f88f38"/><path d="M7 13h5M7 16h8" stroke="#f88f38" stroke-width="1.9" stroke-linecap="round"/></svg></div>
       <div><div class="eyebrow">Tu herramienta central</div><h2>El Panel de Autor</h2></div>
     </div>
     <p class="sec-sub">Es tu espacio online personal y tu principal herramienta de seguimiento. Te recomendamos familiarizarte con él desde el comienzo. Según la etapa de tu libro, vas a poder ver:</p>
     <div class="panel-feats">
-      <div class="feat"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#004aad" stroke-width="1.7"/><path d="M9 12l2 2 4-4" stroke="#f88f38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>El estado de tu libro</b> y cada etapa del proceso.</span></div>
-      <div class="feat"><svg viewBox="0 0 24 24" fill="none"><path d="M4 18L9 12l4 4 7-8" stroke="#004aad" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Ventas, movimientos y liquidaciones</b> una vez entregado.</span></div>
-      <div class="feat"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.3-7-10a7 7 0 0114 0c0 5.7-7 10-7 10z" stroke="#004aad" stroke-width="1.7"/><circle cx="12" cy="11" r="2.4" stroke="#f88f38" stroke-width="1.8"/></svg><span><b>Dónde se comercializa</b> tu obra: librerías y plataformas.</span></div>
-      <div class="feat"><svg viewBox="0 0 24 24" fill="none"><path d="M5 19V5h14v14zM9 9h6M9 13h6" stroke="#004aad" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="6" r="2" fill="#f88f38"/></svg><span><b>Novedades</b>: ferias, charlas y eventos de la editorial.</span></div>
+      <div class="feat"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#003E96" stroke-width="1.7"/><path d="M9 12l2 2 4-4" stroke="#f88f38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>El estado de tu libro</b> y cada etapa del proceso.</span></div>
+      <div class="feat"><svg viewBox="0 0 24 24" fill="none"><path d="M4 18L9 12l4 4 7-8" stroke="#003E96" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Ventas, movimientos y liquidaciones</b> una vez entregado.</span></div>
+      <div class="feat"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.3-7-10a7 7 0 0114 0c0 5.7-7 10-7 10z" stroke="#003E96" stroke-width="1.7"/><circle cx="12" cy="11" r="2.4" stroke="#f88f38" stroke-width="1.8"/></svg><span><b>Dónde se comercializa</b> tu obra: librerías y plataformas.</span></div>
+      <div class="feat"><svg viewBox="0 0 24 24" fill="none"><path d="M5 19V5h14v14zM9 9h6M9 13h6" stroke="#003E96" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="6" r="2" fill="#f88f38"/></svg><span><b>Novedades</b>: ferias, charlas y eventos de la editorial.</span></div>
     </div>
     <div class="callout info">
-      <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="9" width="16" height="11" rx="2" stroke="#004aad" stroke-width="1.7"/><path d="M8 9V6a4 4 0 018 0v3" stroke="#004aad" stroke-width="1.7"/><circle cx="12" cy="14.5" r="1.6" fill="#f88f38"/></svg>
+      <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="9" width="16" height="11" rx="2" stroke="#003E96" stroke-width="1.7"/><path d="M8 9V6a4 4 0 018 0v3" stroke="#003E96" stroke-width="1.7"/><circle cx="12" cy="14.5" r="1.6" fill="#f88f38"/></svg>
       <div class="cbody"><b>Cómo ingresar — y un dato importante</b>Entrás escaneando el código QR de tu Orden de Trabajo, o desde la librería web con tu correo. El link es personal: no lo compartas públicamente. Más adelante vas a recibir un manual dedicado solo al Panel.</div>
     </div>
   </section>
 
   <section class="card" id="contacto">
     <div class="sec-head">
-      <div class="sec-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5h16v12H7l-3 3z" stroke="#004aad" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 9h8M8 13h5" stroke="#f88f38" stroke-width="2" stroke-linecap="round"/></svg></div>
+      <div class="sec-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5h16v12H7l-3 3z" stroke="#003E96" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 9h8M8 13h5" stroke="#f88f38" stroke-width="2" stroke-linecap="round"/></svg></div>
       <div><div class="eyebrow">Acompañamiento</div><h2>Cómo nos contactás</h2></div>
     </div>
     <div class="contact-lead">
-      <svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="9" r="3.2" stroke="#004aad" stroke-width="1.7"/><path d="M3.5 19a5.5 5.5 0 0111 0" stroke="#004aad" stroke-width="1.7" stroke-linecap="round"/><circle cx="17" cy="8" r="2.6" stroke="#f88f38" stroke-width="1.7"/><path d="M14.5 18a4.5 4.5 0 016.5-4" stroke="#f88f38" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="9" r="3.2" stroke="#003E96" stroke-width="1.7"/><path d="M3.5 19a5.5 5.5 0 0111 0" stroke="#003E96" stroke-width="1.7" stroke-linecap="round"/><circle cx="17" cy="8" r="2.6" stroke="#f88f38" stroke-width="1.7"/><path d="M14.5 18a4.5 4.5 0 016.5-4" stroke="#f88f38" stroke-width="1.7" stroke-linecap="round"/></svg>
       <p>A lo largo del proceso vas a recibir mensajes de <strong>varios nombres distintos</strong>: cada área de la editorial tiene su función y se comunica cuando le toca acompañarte. Es totalmente normal. Y siempre vas a tener una puerta abierta para consultar.</p>
     </div>
     <div class="channels">
       <div class="channel">
         <div class="chead">
-          <div class="cico ci-blue"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.6" stroke="#004aad" stroke-width="1.8"/><path d="M5 20a7 7 0 0114 0" stroke="#004aad" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+          <div class="cico ci-blue"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.6" stroke="#003E96" stroke-width="1.8"/><path d="M5 20a7 7 0 0114 0" stroke="#003E96" stroke-width="1.8" stroke-linecap="round"/></svg></div>
           <div><div class="ctag">Tu referente</div><div class="ctitle">El editor de siempre</div></div>
         </div>
         <p>Siempre podés escribirle al <strong>editor con el que venías hablando</strong>. Es tu contacto de confianza y conoce tu proyecto desde el inicio.</p>
       </div>
       <div class="channel">
         <div class="chead">
-          <div class="cico ci-blue"><svg viewBox="0 0 24 24" fill="none"><path d="M3 7l9 6 9-6" stroke="#004aad" stroke-width="1.8" stroke-linejoin="round"/><rect x="3" y="5" width="18" height="14" rx="2" stroke="#004aad" stroke-width="1.8"/></svg></div>
+          <div class="cico ci-blue"><svg viewBox="0 0 24 24" fill="none"><path d="M3 7l9 6 9-6" stroke="#003E96" stroke-width="1.8" stroke-linejoin="round"/><rect x="3" y="5" width="18" height="14" rx="2" stroke="#003E96" stroke-width="1.8"/></svg></div>
           <div><div class="ctag">Facturación</div><div class="ctitle">Malena</div></div>
         </div>
         <p>Para todo lo relacionado con pagos y facturación.</p>
         <div class="cdata">
-          <a href="mailto:dunkenrecepcion@gmail.com"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" style="vertical-align:-2px;margin-right:5px;"><path d="M3 7l9 6 9-6" stroke="#004aad" stroke-width="2" stroke-linejoin="round"/><rect x="3" y="5" width="18" height="14" rx="2" stroke="#004aad" stroke-width="2"/></svg>dunkenrecepcion@gmail.com</a>
-          <a href="https://wa.me/5491127382282"><svg width="14" height="14" viewBox="0 0 32 32" fill="#004aad" style="vertical-align:-2px;margin-right:5px;"><path d="M16 3C9 3 3.5 8.6 3.5 15.5c0 2.4.7 4.7 1.9 6.7L3.3 29l7-1.8c1.9 1 4 1.6 6.2 1.6h.1c6.9 0 12.5-5.6 12.5-12.5C29 8.6 23.4 3 16 3zm0 22.8c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4a10.3 10.3 0 01-1.6-5.6c0-5.7 4.7-10.4 10.4-10.4 2.8 0 5.4 1.1 7.3 3a10.3 10.3 0 013 7.4c0 5.7-4.7 10.4-10.4 10.4zm5.7-7.8c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-1.8-.9-3-1.6-4.2-3.6-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9 0 1.7 1.2 3.4 1.4 3.6.2.2 2.5 3.8 6 5.3 2.2 1 3.1 1 4.2.9.7-.1 1.8-.7 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>+54 9 11 2738-2282</a>
+          <a href="mailto:info@dunken.com.ar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" style="vertical-align:-2px;margin-right:5px;"><path d="M3 7l9 6 9-6" stroke="#003E96" stroke-width="2" stroke-linejoin="round"/><rect x="3" y="5" width="18" height="14" rx="2" stroke="#003E96" stroke-width="2"/></svg>info@dunken.com.ar</a>
+          <a href="https://wa.me/5491127382282"><svg width="14" height="14" viewBox="0 0 32 32" fill="#003E96" style="vertical-align:-2px;margin-right:5px;"><path d="M16 3C9 3 3.5 8.6 3.5 15.5c0 2.4.7 4.7 1.9 6.7L3.3 29l7-1.8c1.9 1 4 1.6 6.2 1.6h.1c6.9 0 12.5-5.6 12.5-12.5C29 8.6 23.4 3 16 3zm0 22.8c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4a10.3 10.3 0 01-1.6-5.6c0-5.7 4.7-10.4 10.4-10.4 2.8 0 5.4 1.1 7.3 3a10.3 10.3 0 013 7.4c0 5.7-4.7 10.4-10.4 10.4zm5.7-7.8c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-1.8-.9-3-1.6-4.2-3.6-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9 0 1.7 1.2 3.4 1.4 3.6.2.2 2.5 3.8 6 5.3 2.2 1 3.1 1 4.2.9.7-.1 1.8-.7 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>+54 9 11 2738-2282</a>
         </div>
       </div>
       <div class="channel wide">
@@ -440,10 +441,10 @@
       </div>
       <div class="channel wide">
         <div class="chead">
-          <div class="cico ci-blue"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2.5" stroke="#004aad" stroke-width="1.8"/><path d="M3 9h18" stroke="#004aad" stroke-width="1.8"/><path d="M7 13h6M7 16h4" stroke="#004aad" stroke-width="1.9" stroke-linecap="round"/></svg></div>
+          <div class="cico ci-blue"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2.5" stroke="#003E96" stroke-width="1.8"/><path d="M3 9h18" stroke="#003E96" stroke-width="1.8"/><path d="M7 13h6M7 16h4" stroke="#003E96" stroke-width="1.9" stroke-linecap="round"/></svg></div>
           <div><div class="ctag">Autogestión</div><div class="ctitle">Asistente del Panel de Autor</div></div>
         </div>
-        <p>Dentro de tu Panel de Autor vas a encontrar un <strong>asistente integrado</strong>, conectado a la información de tu libro y de la editorial. Es la forma más rápida de resolver dudas del día a día: puede contarte en qué etapa está tu obra, pasarte los contactos del área que necesites y darte datos puntuales del proceso, sin que tengas que esperar una respuesta. Lo tenés siempre a mano, en el mismo lugar donde seguís tu libro.</p>
+        <p>Dentro de tu Panel de Autor vas a encontrar un <strong>asistente integrado</strong>, conectado a la información de tu libro y de la editorial. Te ayuda con las dudas del día a día: puede contarte en qué etapa está tu obra, pasarte los contactos del área que necesites y darte datos puntuales del proceso, sin que tengas que esperar una respuesta. Lo tenés siempre a mano, en el mismo lugar donde seguís tu libro.</p>
       </div>
       <div class="channel wide">
         <div class="chead">
@@ -460,8 +461,8 @@
         </div>
         <p>Siempre que quieras podés acercarte a la editorial o llamarnos. Estamos para acompañarte.</p>
         <div class="cdata">
-          <a href="https://maps.app.goo.gl/AtePhnjKEfJ8Rqq99" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" style="vertical-align:-2px;margin-right:5px;"><path d="M12 21s-7-5-7-11a7 7 0 0114 0c0 6-7 11-7 11z" stroke="#004aad" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4" stroke="#004aad" stroke-width="2"/></svg>Ayacucho 357, CABA</a>
-          <a href="tel:+541149547700"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" style="vertical-align:-2px;margin-right:5px;"><path d="M4 5c0 9 6 15 15 15l2-4-5-2-2 2c-3-1.5-5.5-4-7-7l2-2-2-5z" stroke="#004aad" stroke-width="2" stroke-linejoin="round"/></svg>(011) 4954-7700</a>
+          <a href="https://maps.app.goo.gl/AtePhnjKEfJ8Rqq99" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" style="vertical-align:-2px;margin-right:5px;"><path d="M12 21s-7-5-7-11a7 7 0 0114 0c0 6-7 11-7 11z" stroke="#003E96" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4" stroke="#003E96" stroke-width="2"/></svg>Ayacucho 357, CABA</a>
+          <a href="tel:+541149547700"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" style="vertical-align:-2px;margin-right:5px;"><path d="M4 5c0 9 6 15 15 15l2-4-5-2-2 2c-3-1.5-5.5-4-7-7l2-2-2-5z" stroke="#003E96" stroke-width="2" stroke-linejoin="round"/></svg>(011) 4954-7700</a>
         </div>
       </div>
     </div>
@@ -469,42 +470,14 @@
 
   <section class="card" id="faq">
     <div class="sec-head">
-      <div class="sec-ico"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#004aad" stroke-width="1.8"/><path d="M9.5 9.5a2.5 2.5 0 014.5 1.5c0 1.7-2.5 2-2.5 3.5" stroke="#004aad" stroke-width="1.8" stroke-linecap="round"/><circle cx="11.9" cy="17" r="1.1" fill="#f88f38"/></svg></div>
+      <div class="sec-ico"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#003E96" stroke-width="1.8"/><path d="M9.5 9.5a2.5 2.5 0 014.5 1.5c0 1.7-2.5 2-2.5 3.5" stroke="#003E96" stroke-width="1.8" stroke-linecap="round"/><circle cx="11.9" cy="17" r="1.1" fill="#f88f38"/></svg></div>
       <div><div class="eyebrow">Dudas habituales</div><h2>Preguntas frecuentes</h2></div>
     </div>
-    <p class="sec-sub">Las consultas que más nos hacen los autores al iniciar. Si tu duda no está acá, escribinos sin problema.</p>
+    <p class="sec-sub">Tres dudas de esta etapa. Las demás (derechos, ISBN, corrección, ventas y paquete digital) están en las preguntas frecuentes de nuestra web.</p>
     <div style="margin-top:20px;">
-      <details>
-        <summary>¿A quién pertenecen los derechos de mi obra?<span class="qmark">+</span></summary>
-        <div class="answer"><p>Íntegramente a vos. No tenés compromiso de exclusividad con Dunken: podés imprimir tu libro con otra entidad, en cualquier momento, sin autorización. Todo lo que vendas por tu cuenta es 100% tuyo.</p></div>
-      </details>
-      <details>
-        <summary>¿Qué es el ISBN y quién lo tramita?<span class="qmark">+</span></summary>
-        <div class="answer"><p>El ISBN es el identificador internacional de publicaciones. Todos los libros publicados en el país deben llevarlo, y se gestiona antes de la impresión. La editorial lo tramita bajo su sello como parte de los servicios incluidos. Cada formato (impreso y digital) requiere un ISBN distinto.</p></div>
-      </details>
-      <details>
-        <summary>¿La editorial corrige mi libro?<span class="qmark">+</span></summary>
-        <div class="answer"><p>El libro se diagrama tal como lo presentás, y luego se aplican las correcciones que indiques en la galera. La editorial no realiza la corrección literaria: el responsable del contenido sos vos. Te recomendamos contratar un corrector profesional; contamos con una sección de correctores que trabajan habitualmente con nuestros autores.</p></div>
-      </details>
-      <details>
-        <summary>¿Qué es una prueba de galera?<span class="qmark">+</span></summary>
-        <div class="answer"><p>Es una impresión con la fisonomía que tendrá tu libro. Sirve para que revises el texto, detectes errores y marques correcciones. No es la versión final: es tu oportunidad de ajustar todo antes de autorizar la impresión.</p></div>
-      </details>
-      <details>
-        <summary>¿Cuántos ejemplares dejo para distribución?<span class="qmark">+</span></summary>
-        <div class="answer"><p>Lo definís vos. Como referencia, en una edición de 200 ejemplares los autores suelen dejar alrededor de 80 para distribución en librerías y venta en Dunken. Algunas cadenas tienen requerimientos de cantidad. También podés llevarte todos los ejemplares para venderlos por tu cuenta.</p></div>
-      </details>
-      <details>
-        <summary>¿Qué porcentaje de las ventas recibo?<span class="qmark">+</span></summary>
-        <div class="answer"><p>Recibís el 50% del precio de venta por cada ejemplar vendido a través de la editorial y las librerías. En ventas por librerías externas: 50% para vos, 20% para la editorial y 30% para la librería. Lo que vendas de forma personal es 100% tuyo.</p></div>
-      </details>
       <details>
         <summary>¿Cómo cobro mis ventas?<span class="qmark">+</span></summary>
         <div class="answer"><p>Las liquidaciones se solicitan exclusivamente desde tu Panel de Autor. El pago se realiza por transferencia a tu CBU (que cargás en el panel). No es inmediato: al ser un proceso manual, puede demorar algunas semanas.</p></div>
-      </details>
-      <details>
-        <summary>¿Puedo publicar mi libro en formato digital?<span class="qmark">+</span></summary>
-        <div class="answer"><p>Sí. Existe un paquete digital para publicar tu obra como eBook, audiolibro y flipbook en plataformas como Amazon Kindle y Google Books, además de nuestra plataforma propia. Podés consultar precios y opciones con la editorial.</p></div>
       </details>
       <details>
         <summary>¿Por qué me escriben distintas personas de la editorial?<span class="qmark">+</span></summary>
@@ -512,14 +485,16 @@
       </details>
       <details>
         <summary>¿Hasta cuándo quedan mis libros en la editorial?<span class="qmark">+</span></summary>
-        <div class="answer"><p>La consignación y distribución dura aproximadamente dos años. Pasado ese plazo, te contactamos para que retires los ejemplares restantes y sigas comercializándolos, o para coordinar otras opciones como la donación a bibliotecas populares.</p></div>
+        <div class="answer"><p>La consignación y distribución dura dos años. Pasado ese plazo, te contactamos para que retires los ejemplares restantes y sigas comercializándolos, o para coordinar otras opciones como la donación a bibliotecas populares.</p></div>
       </details>
     </div>
+    <!-- PREGUNTAS FRECUENTES DE LA WEB: cuando la web nueva pase a la real, cambiar WEBTEST/faq.php por la dirección definitiva -->
+    <div class="callout info"><div class="cbody"><b>Más preguntas, en nuestra web</b>Derechos, ISBN, corrección, cuánto cobrás por las ventas, paquete digital y más. <a href="https://www.dunken.org/WEBTEST/faq.php" style="font-weight:700;">Ver las preguntas frecuentes →</a></div></div>
   </section>
 
   <section class="card" id="comunidad">
     <div class="sec-head">
-      <div class="sec-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M4 11a8 8 0 018-8M4 11a8 8 0 008 8M12 3a8 8 0 018 8M20 11a8 8 0 01-8 8" stroke="#004aad" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="11" r="2.2" fill="#f88f38"/></svg></div>
+      <div class="sec-ico"><svg viewBox="0 0 24 24" fill="none"><path d="M4 11a8 8 0 018-8M4 11a8 8 0 008 8M12 3a8 8 0 018 8M20 11a8 8 0 01-8 8" stroke="#003E96" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="11" r="2.2" fill="#f88f38"/></svg></div>
       <div><div class="eyebrow">No estás solo/a en esto</div><h2>Sumate a la comunidad Dunken</h2></div>
     </div>
     <p class="sec-sub">Publicar es también formar parte de algo más grande. Seguinos en redes para estar al tanto de novedades, ferias y autores, y sumate a nuestra comunidad para conectar con otros escritores que están transitando el mismo camino.</p>
@@ -537,7 +512,7 @@
 
     <div class="comunidad-banner">
       <div class="cb-head">
-        <div class="cb-ico"><svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="9" r="3" stroke="#004aad" stroke-width="1.8"/><path d="M3.5 19a5.5 5.5 0 0111 0" stroke="#004aad" stroke-width="1.8" stroke-linecap="round"/><circle cx="17" cy="8" r="2.4" stroke="#f88f38" stroke-width="1.8"/><path d="M14.5 18a4.5 4.5 0 016.5-4" stroke="#f88f38" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+        <div class="cb-ico"><svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="9" r="3" stroke="#003E96" stroke-width="1.8"/><path d="M3.5 19a5.5 5.5 0 0111 0" stroke="#003E96" stroke-width="1.8" stroke-linecap="round"/><circle cx="17" cy="8" r="2.4" stroke="#f88f38" stroke-width="1.8"/><path d="M14.5 18a4.5 4.5 0 016.5-4" stroke="#f88f38" stroke-width="1.8" stroke-linecap="round"/></svg></div>
         <div>
           <div class="cb-tag">Grupo de WhatsApp</div>
           <div class="cb-title">Comunidad de autores Dunken</div>
@@ -571,7 +546,7 @@
 
 <footer>
   <p class="logo">Editorial Dunken</p>
-  <p>30 años al servicio del autor independiente · Manual de Bienvenida del Autor</p>
+  <p>+30 años al servicio del autor independiente · Manual de Bienvenida del Autor</p>
 </footer>
 
 </body>
